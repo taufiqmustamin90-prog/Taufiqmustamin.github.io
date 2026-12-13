@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102b46">
+<title>PAI Cerdas — Agen AI & Bot Akhlak Mulia</title>
+<style>
+:root{--navy:#102b46;--blue:#1e5575;--teal:#16877d;--gold:#e9b95b;--cream:#fffaf0;--ink:#203044;--muted:#667789;--line:#e5eaf0;--white:#fff;--shadow:0 14px 40px #102b4612}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f7fa;color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:radial-gradient(circle at 85% 15%,#2c7b83 0,transparent 28%),linear-gradient(125deg,#102b46,#174c68 65%,#16877d);color:white;padding:26px max(22px,calc((100% - 1120px)/2)) 58px;position:relative;overflow:hidden}
+header:after{content:"✦";position:absolute;font-size:220px;right:5%;bottom:-100px;color:#ffffff0d}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:.08em;font-size:.82rem;color:#d7e8e9}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.78rem;color:#e7f2f2}
+.hero{max-width:850px;padding-top:42px;position:relative;z-index:1}.eyebrow{color:#f3d28e;font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.76rem}.hero h1{font-family:Georgia,serif;font-size:clamp(2.1rem,5vw,4rem);line-height:1.12;margin:12px 0 16px;max-width:820px}.hero p{max-width:700px;color:#e1edf0;font-size:1.08rem;margin:0 0 22px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}
+button,.btn{border:0;border-radius:12px;padding:11px 17px;font-weight:750;cursor:pointer;font:inherit;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+.primary{background:var(--gold);color:#24364a}.secondary{background:#ffffff18;color:white;border:1px solid #ffffff55}.action{background:var(--navy);color:white}.soft{background:#eaf3f4;color:#155b62}.outline{background:white;border:1px solid var(--line);color:var(--ink)}button:hover,.btn:hover{transform:translateY(-1px);filter:brightness(.98)}
+nav{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:5px;padding:8px 12px;overflow-x:auto}
+nav a{color:#526477;text-decoration:none;font-size:.88rem;font-weight:700;padding:9px 13px;border-radius:10px;white-space:nowrap}nav a:hover{background:#edf4f4;color:#125b61}
+main{max-width:1120px;margin:0 auto;padding:30px 22px 70px}.section{margin:0 0 42px;scroll-margin-top:80px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:17px}.kicker{font-size:.73rem;text-transform:uppercase;letter-spacing:.14em;color:var(--teal);font-weight:850}.section h2{font:700 clamp(1.55rem,3vw,2.2rem)/1.2 Georgia,serif;color:var(--navy);margin:4px 0}.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat( auto-fit,minmax(220px,1fr));gap:15px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.card h3{margin:5px 0 8px;color:var(--navy);font-size:1.12rem}.icon{width:42px;height:42px;border-radius:13px;background:#eaf4f1;display:grid;place-items:center;font-size:1.35rem}.tag{display:inline-block;border-radius:99px;background:#fff4d9;color:#7a5714;padding:3px 10px;font-size:.75rem;font-weight:800}.callout{border-left:4px solid var(--gold);background:#fff9e9;border-radius:0 14px 14px 0;padding:15px 18px;margin:16px 0}.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lesson{border-top:4px solid var(--teal)}.lesson .benefit{background:#edf7f3;border-radius:10px;padding:10px 12px;margin-top:12px;color:#245c4d;font-size:.92rem}.small{font-size:.9rem}
+ul.clean{padding-left:19px;margin:8px 0}li{margin:4px 0}
+.chatbox{display:flex;flex-direction:column;gap:12px}.chatlog{background:#f7fafb;border:1px solid var(--line);border-radius:14px;padding:14px;min-height:190px;max-height:360px;overflow:auto}.bubble{padding:11px 14px;border-radius:14px;margin:8px 0;max-width:88%;white-space:pre-wrap}.bot{background:#e9f3f2;border-bottom-left-radius:4px}.user{background:#173f5b;color:white;margin-left:auto;border-bottom-right-radius:4px}.chatform{display:flex;gap:8px}.chatform input{flex:1;min-width:0}.field,input,textarea{font:inherit;border:1px solid #d7e0e7;border-radius:11px;padding:11px 13px;background:white;color:var(--ink);width:100%}textarea{min-height:110px;resize:vertical}.suggestions{display:flex;gap:7px;flex-wrap:wrap}.suggestions button{font-size:.8rem;padding:7px 10px}
+.case{border:1px solid var(--line);border-radius:15px;padding:16px;background:white;margin-bottom:12px}.case p{margin:5px 0 10px}.case button{margin:4px 5px 4px 0;font-size:.9rem}.feedback{font-weight:700;margin-top:8px;padding:10px;border-radius:10px;background:#f1f6f5}
+.quiz-item{padding:16px 0;border-bottom:1px solid var(--line)}.quiz-item p{font-weight:750;margin:0 0 8px}.quiz-item label{display:block;padding:5px 0;cursor:pointer}.result{padding:17px;border-radius:14px;background:#eaf5f1;margin-top:15px;display:none}
+footer{background:var(--navy);color:#dce8ed;padding:28px 22px;text-align:center}footer strong{color:white}
+@media(max-width:700px){.two{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}.chatform{flex-direction:column}header{padding-bottom:42px}}
+@media print{nav,.hero-actions,button,.chatform,.suggestions{display:none!important}body{background:white}.card{box-shadow:none;break-inside:avoid}header{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header id="beranda">
+ <div class="topline"><div class="brand">✦ PAI CERDAS · TEMAN BELAJAR AKHLAK</div><span class="pill">Media pembelajaran interaktif · Fase E</span></div>
+ <div class="hero">
+  <div class="eyebrow">Pendidikan Agama Islam dan Budi Pekerti · Kelas X</div>
+  <h1>Manfaat Menghindari Sikap Hidup Berfoya-foya, Riya, Sum’ah, Takabur dan Hasad</h1>
+  <p>Belajar memahami perilaku, mengenali contohnya dalam kehidupan sehari-hari, lalu membiasakan akhlak mulia: sederhana, ikhlas, rendah hati, bersyukur, dan ikut bahagia atas kebaikan orang lain.</p>
+  <div class="hero-actions"><a class="btn primary" href="#materi">Mulai Belajar →</a><a class="btn secondary" href="#bot">Tanya Bot</a></div>
+ </div>
+</header>
+<nav aria-label="Navigasi utama">
+ <a href="#materi">📚 Materi</a><a href="#bot">🤖 Tanya Bot</a><a href="#kasus">🧩 Studi Kasus</a><a href="#kuis">✍️ Kuis</a><a href="#refleksi">🌱 Refleksi</a>
+</nav>
+<main>
+<section class="section" id="tujuan">
+ <div class="section-head"><div><div class="kicker">Arah pembelajaran</div><h2>Setelah belajar, kamu mampu…</h2></div><span class="tag">PAI Kelas X · UPT SMA Negeri 3 Palopo</span></div>
+ <div class="grid">
+  <div class="card"><div class="icon">🔎</div><h3>Mengenali</h3><p class="muted small">Menjelaskan makna dan mengenali contoh lima perilaku tercela.</p></div>
+  <div class="card"><div class="icon">🧠</div><h3>Menganalisis</h3><p class="muted small">Memahami dampak perilaku tersebut bagi diri sendiri dan orang lain.</p></div>
+  <div class="card"><div class="icon">🌿</div><h3>Membiasakan</h3><p class="muted small">Memilih tindakan sederhana untuk membangun akhlak terpuji.</p></div>
+ </div>
+</section>
+
+<section class="section" id="materi">
+ <div class="section-head"><div><div class="kicker">Bagian 01 · Belajar materi</div><h2>Lima sikap yang perlu kita hindari</h2><p class="muted">Pahami arti, contoh, dampak, dan kebiasaan baik penggantinya.</p></div></div>
+ <div class="grid">
+  <article class="card lesson"><div class="icon">🛍️</div><span class="tag">Hidup sederhana</span><h3>1. Berfoya-foya</h3><p> Menggunakan harta atau waktu secara berlebihan untuk kesenangan, tanpa mempertimbangkan kebutuhan dan manfaatnya.</p><p><b>Contoh:</b> memaksakan membeli barang bermerek demi gengsi, menghamburkan uang jajan, atau membeli sesuatu hanya agar terlihat hebat.</p><p><b>Dampak:</b> boros, sulit mengatur keuangan, lalai terhadap kewajiban, dan kurang peduli kepada yang membutuhkan.</p><div class="benefit"><b>Manfaat menghindarinya:</b> hidup lebih hemat, mandiri, bersyukur, mampu menabung, dan lebih peduli kepada sesama.</div><p class="small"><b>Latihan:</b> bedakan kebutuhan dan keinginan sebelum membeli sesuatu.</p></article>
+  <article class="card lesson"><div class="icon">🎭</div><span class="tag">Ikhlas</span><h3>2. Riya</h3><p>Melakukan amal ibadah atau kebaikan dengan tujuan ingin dilihat dan mendapat pujian manusia.</p><p><b>Contoh:</b> bersedekah hanya ketika ada orang yang melihat atau sengaja memamerkan ibadah agar dianggap saleh.</p><p><b>Dampak:</b> keikhlasan rusak, hati bergantung pada penilaian manusia, dan amal kehilangan nilai ketulusan.</p><div class="benefit"><b>Manfaat menghindarinya:</b> hati lebih ikhlas, tenang, konsisten berbuat baik, dan tidak bergantung pada pujian.</div><p class="small"><b>Latihan:</b> luruskan niat sebelum beramal dan tetap berbuat baik meskipun tidak dilihat orang.</p></article>
+  <article class="card lesson"><div class="icon">📢</div><span class="tag">Menjaga ketulusan</span><h3>3. Sum’ah</h3><p>Memperdengarkan atau menceritakan amal kebaikan kepada orang lain agar mendapat pujian atau reputasi baik.</p><p><b>Contoh:</b> menceritakan sedekah atau ibadah berulang kali dengan maksud agar orang mengagumi dirinya.</p><p><b>Dampak:</b> menumbuhkan keinginan dipuji, mengurangi ketulusan, dan dapat menyakiti perasaan orang lain.</p><div class="benefit"><b>Manfaat menghindarinya:</b> menjaga kehormatan amal, melatih rendah hati, dan lebih fokus pada manfaat kebaikan.</div><p class="small"><b>Latihan:</b> ceritakan amal hanya bila ada tujuan baik, misalnya mengajak atau memberi teladan, bukan mencari pujian.</p></article>
+  <article class="card lesson"><div class="icon">👑</div><span class="tag">Rendah hati</span><h3>4. Takabur</h3><p>Merasa diri lebih tinggi atau lebih baik daripada orang lain, disertai sikap meremehkan atau menolak kebenaran.</p><p><b>Contoh:</b> mengejek teman karena nilai, kekayaan, penampilan, atau latar belakangnya; tidak mau menerima nasihat.</p><p><b>Dampak:</b> dijauhi teman, sulit memperbaiki diri, memicu permusuhan, dan menghalangi seseorang menerima kebenaran.</p><div class="benefit"><b>Manfaat menghindarinya:</b> mudah menerima nasihat, disukai dalam pergaulan, menghargai sesama, dan terus belajar.</div><p class="small"><b>Latihan:</b> hargai setiap orang dan ingat bahwa kemampuan adalah amanah yang patut disyukuri.</p></article>
+  <article class="card lesson"><div class="icon">💚</div><span class="tag">Syukur dan ikut bahagia</span><h3>5. Hasad</h3><p>Perasaan iri atau dengki terhadap nikmat yang dimiliki orang lain serta berharap nikmat itu hilang darinya.</p><p><b>Contoh:</b> tidak senang saat teman berprestasi, lalu berharap ia gagal atau menyebarkan komentar buruk.</p><p><b>Dampak:</b> hati gelisah, hubungan rusak, muncul permusuhan, dan lupa mensyukuri nikmat sendiri.</p><div class="benefit"><b>Manfaat menghindarinya:</b> hati lebih damai, persaudaraan terjaga, mudah bersyukur, dan termotivasi meraih kebaikan dengan cara yang benar.</div><p class="small"><b>Latihan:</b> doakan kebaikan teman, beri selamat, dan fokus mengembangkan potensi diri.</p></article>
+ </div>
+ <div class="callout"><b>Ingat perbedaannya:</b> Riya berkaitan dengan ingin <i>dilihat</i>, sedangkan sum’ah berkaitan dengan ingin amal <i>didengar/diketahui</i> orang. Takabur adalah merasa lebih hebat dan merendahkan orang lain; hasad adalah dengki terhadap nikmat orang lain.</div>
+</section>
+
+<section class="section" id="bot">
+ <div class="section-head"><div><div class="kicker">Bagian 02 · Tanya jawab</div><h2>Teman Belajar PAI Bot</h2><p class="muted">Ketik pertanyaanmu dengan bahasa sendiri. Bot prototipe ini memberi jawaban dari panduan materi di halaman ini.</p></div><span class="tag">Mode demo · respons berbasis topik</span></div>
+ <div class="card chatbox">
+  <div class="chatlog" id="chatlog" aria-live="polite"><div class="bubble bot">Assalamu’alaikum! 😊 Saya PAI Cerdas Bot. Mau belajar tentang berfoya-foya, riya, sum’ah, takabur, atau hasad? Kamu juga bisa bertanya tentang manfaat menghindarinya.</div></div>
+  <div class="suggestions"><button class="soft" onclick="ask('Apa perbedaan riya dan sum’ah?')">Riya vs sum’ah</button><button class="soft" onclick="ask('Bagaimana cara menghindari hasad?')">Cara menghindari hasad</button><button class="soft" onclick="ask('Apa manfaat hidup sederhana?')">Manfaat hidup sederhana</button></div>
+  <form class="chatform" id="chatform"><input id="question" placeholder="Contoh: Bagaimana cara menghindari takabur?" autocomplete="off" required><button class="action">Kirim pertanyaan ↗</button></form>
+  <p class="muted small">Catatan: ini adalah simulasi chatbot edukatif berbasis aturan, bukan integrasi model AI daring. Untuk jawaban dalil atau persoalan agama yang lebih mendalam, konfirmasikan kepada guru PAI dan sumber tepercaya.</p>
+ </div>
+</section>
+
+<section class="section" id="kasus">
+ <div class="section-head"><div><div class="kicker">Bagian 03 · Belajar dari situasi</div><h2>Studi kasus akhlak</h2><p class="muted">Pilih tindakan yang paling tepat, lalu baca alasannya.</p></div></div>
+ <div class="case"><span class="tag">Kasus 1 · Pertemanan</span><p><b>Temanmu mendapat juara kelas. Kamu merasa tidak senang dan berharap ia gagal pada lomba berikutnya.</b></p><button class="outline" onclick="caseAnswer(1,0)">A. Menjauhinya karena iri</button><button class="outline" onclick="caseAnswer(1,1)">B. Memberi selamat dan menjadikannya motivasi</button><button class="outline" onclick="caseAnswer(1,2)">C. Menyebarkan kekurangannya</button><div id="case1" class="feedback" hidden></div></div>
+ <div class="case"><span class="tag">Kasus 2 · Media sosial</span><p><b>Seseorang mengunggah kegiatan sedekahnya semata-mata agar dipuji sebagai orang dermawan.</b></p><button class="outline" onclick="caseAnswer(2,0)">A. Riya, jika ingin dilihat dan dipuji</button><button class="outline" onclick="caseAnswer(2,1)">B. Hasad</button><button class="outline" onclick="caseAnswer(2,2)">C. Hidup sederhana</button><div id="case2" class="feedback" hidden></div></div>
+ <div class="case"><span class="tag">Kasus 3 · Mengelola uang</span><p><b>Kamu ingin membeli gawai baru hanya agar tidak kalah dari teman, padahal gawai lama masih berfungsi dan uangnya untuk kebutuhan sekolah.</b></p><button class="outline" onclick="caseAnswer(3,0)">A. Tetap membeli demi gengsi</button><button class="outline" onclick="caseAnswer(3,1)">B. Meminjam uang tanpa rencana</button><button class="outline" onclick="caseAnswer(3,2)">C. Menunda, mendahulukan kebutuhan, dan menabung</button><div id="case3" class="feedback" hidden></div></div>
+ <div class="case"><span class="tag">Kasus 4 · Sikap di kelas</span><p><b>Seorang siswa mendapat nilai tinggi lalu mengejek teman yang nilainya rendah dan menolak nasihat guru.</b></p><button class="outline" onclick="caseAnswer(4,0)">A. Takabur</button><button class="outline" onclick="caseAnswer(4,1)">B. Sum’ah</button><button class="outline" onclick="caseAnswer(4,2)">C. Syukur</button><div id="case4" class="feedback" hidden></div></div>
+</section>
+
+<section class="section" id="kuis">
+ <div class="section-head"><div><div class="kicker">Bagian 04 · Evaluasi</div><h2>Kuis pemahaman</h2><p class="muted">Jawab 10 pertanyaan. Tekan “Periksa jawaban” untuk melihat skor dan pembahasan singkat.</p></div><span class="tag">Target belajar: nilai ≥ 75</span></div>
+ <div class="card"><form id="quiz"></form><button class="action" type="button" onclick="gradeQuiz()">Periksa jawaban</button><button class="outline" type="button" onclick="resetQuiz()">Ulangi kuis</button><div class="result" id="quizresult"></div></div>
+</section>
+
+<section class="section" id="refleksi">
+ <div class="section-head"><div><div class="kicker">Bagian 05 · Pembiasaan</div><h2>Refleksi dan komitmen akhlak mulia</h2><p class="muted">Belajar akan bermakna jika dilanjutkan dengan tindakan nyata.</p></div></div>
+ <div class="two">
+  <div class="card"><h3>Renungkan dirimu</h3><label for="reflection">Kebiasaan apa yang ingin kamu perbaiki setelah mempelajari materi ini?</label><textarea id="reflection" placeholder="Tuliskan refleksimu dengan jujur..."></textarea><label for="commitment">Satu tindakan baik yang akan kamu lakukan mulai hari ini:</label><textarea id="commitment" placeholder="Contoh: mengatur uang jajan dan tidak pamer..."></textarea><button class="action" onclick="saveReflection()">Simpan komitmen di perangkat</button><p class="muted small" id="savednote">Catatan tersimpan hanya di browser/perangkat ini.</p></div>
+  <div class="card"><h3>Checklist kebiasaan baik</h3><label><input type="checkbox"> Saya membedakan kebutuhan dan keinginan.</label><label><input type="checkbox"> Saya berusaha ikhlas saat berbuat baik.</label><label><input type="checkbox"> Saya tidak mencari pujian atas amal.</label><label><input type="checkbox"> Saya menerima nasihat dan menghargai orang lain.</label><label><input type="checkbox"> Saya ikut bahagia atas keberhasilan teman.</label><div class="callout"><b>Pesan penutup</b><br>Akhlak mulia tidak cukup dihafalkan. Ia tumbuh dari niat yang lurus, latihan yang terus-menerus, dan keberanian memperbaiki diri.</div></div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="card">
+  <div class="kicker">Profil karya digital</div><h2>PAI Cerdas: Agen AI dan Bot Akhlak Mulia</h2>
+  <p><b>Pengembang:</b> Taufiq Mustamin, S.Pd.I., M.Pd.</p>
+  <p><b>Satuan pendidikan:</b> UPT SMA Negeri 3 Palopo</p>
+  <p><b>Mata pelajaran:</b> Pendidikan Agama Islam dan Budi Pekerti · Fase E (Kelas X)</p>
+  <p class="muted small">Karya ini merupakan prototipe web pembelajaran yang merangkum alur LK-1 sampai LK-6: identifikasi kebutuhan dan tujuan, rancangan menu, pengembangan prototipe, skenario pengujian, penyempurnaan, serta rencana presentasi/demonstrasi.</p>
+  <div class="callout"><b>Status pengembangan yang transparan:</b> Berdasarkan dokumen LK, tautan bot AI aktif, integrasi model AI, uji coba langsung minimal tiga pengguna, hasil penilaian aktual, dan dokumentasi uji belum tersedia. Chatbot pada file ini adalah simulasi berbasis aturan agar dapat dicoba secara offline; jangan dinyatakan sebagai integrasi AI aktif atau produk final teruji sebelum proses tersebut benar-benar dilakukan.</div>
+  <p class="small"><b>Indikator keberhasilan yang direncanakan:</b> sekurang-kurangnya 80% peserta didik memperoleh nilai kuis minimal 75, mampu menjelaskan minimal empat dari lima perilaku beserta cara menghindarinya, dan menuliskan komitmen akhlak.</p>
+  <button class="outline" onclick="window.print()">Cetak / Simpan sebagai PDF</button>
+ </div>
+</section>
+</main>
+<footer><strong>PAI CERDAS</strong><br>Belajar Akhlak · Membiasakan Kebaikan<br><span class="small">Media belajar interaktif PAI Kelas X · UPT SMA Negeri 3 Palopo</span></footer>
+<script>
+const answers=[
+["Perilaku menghamburkan harta atau menggunakan sesuatu secara berlebihan untuk kesenangan tanpa mempertimbangkan kebutuhan dan manfaatnya.","Berfoya-foya"],
+["Melakukan amal agar dilihat dan mendapat pujian manusia.","Riya"],
+["Menceritakan atau memperdengarkan amal agar mendapat pujian atau reputasi baik.","Sum’ah"],
+["Merasa diri lebih tinggi, meremehkan orang lain, atau menolak kebenaran.","Takabur"],
+["Dengki terhadap nikmat orang lain dan berharap nikmat itu hilang darinya.","Hasad"]
+];
+function botReply(q){
+ const s=q.toLowerCase();
+ if(/beda.*riya|riya.*sum.?ah|sum.?ah.*riya/.test(s))return "Riya adalah beramal agar DILIHAT dan dipuji. Sum’ah adalah menceritakan atau memperdengarkan amal agar DIKETAHUI dan dipuji. Keduanya perlu dihindari dengan meluruskan niat dan menjaga ketulusan.";
+ if(/foya|boros|sederhana|hemat|uang|belanja/.test(s))return "Berfoya-foya berarti menggunakan harta secara berlebihan tanpa mempertimbangkan kebutuhan. Hindari dengan membedakan kebutuhan dan keinginan, membuat prioritas, menabung, serta berbagi. Manfaatnya: hidup lebih teratur, mandiri, dan bersyukur.";
+ if(/riya/.test(s))return "Riya adalah melakukan amal agar dilihat dan dipuji manusia. Latih keikhlasan: luruskan niat sebelum beramal, tidak menggantungkan diri pada pujian, dan tetap berbuat baik meski tidak dilihat.";
+ if(/sum.?ah/.test(s))return "Sum’ah adalah memperdengarkan atau menceritakan amal agar mendapat pujian. Jagalah ketulusan; sampaikan kebaikan hanya jika ada tujuan baik seperti mengajak atau memberi teladan, bukan mencari pengakuan.";
+ if(/takab|sombong|rendah hati/.test(s))return "Takabur adalah merasa lebih tinggi dan merendahkan orang lain atau menolak kebenaran. Hindari dengan menerima nasihat, menghargai semua orang, mengakui kelebihan orang lain, dan bersyukur.";
+ if(/hasad|iri|dengki/.test(s))return "Hasad adalah dengki terhadap nikmat orang lain dan berharap nikmat itu hilang. Hindari dengan mendoakan kebaikan teman, memberi selamat, bersyukur atas nikmat sendiri, dan menjadikan prestasi orang lain sebagai motivasi.";
+ if(/manfaat|faedah|menghindari/.test(s))return "Manfaat menghindari lima sikap ini antara lain: hati lebih tenang, hidup hemat, amal lebih ikhlas, rendah hati, hubungan sosial harmonis, dan tumbuh rasa syukur serta kepedulian.";
+ if(/contoh/.test(s))return "Contoh: membeli barang hanya demi gengsi (foya-foya); bersedekah agar dipuji (riya); menceritakan amal untuk mendapat sanjungan (sum’ah); mengejek teman karena merasa hebat (takabur); tidak senang atas prestasi teman (hasad).";
+ if(/halo|assalam|hai/.test(s))return "Wa’alaikumussalam! 😊 Silakan tanya tentang berfoya-foya, riya, sum’ah, takabur, hasad, contoh, dampak, atau cara menghindarinya.";
+ return "Terima kasih atas pertanyaannya. Saya dapat membantu pada lima topik: berfoya-foya, riya, sum’ah, takabur, dan hasad. Coba tulis nama perilakunya, lalu tanyakan pengertian, contoh, dampak, manfaat menghindari, atau cara memperbaikinya. Untuk dalil dan persoalan agama mendalam, konfirmasikan kepada guru PAI.";
+}
+function addBubble(t,who){const d=document.createElement("div");d.className="bubble "+who;d.textContent=t;document.getElementById("chatlog").appendChild(d);d.scrollIntoView({block:"nearest"});}
+function ask(q){document.getElementById("question").value=q;document.getElementById("chatform").requestSubmit();}
+document.getElementById("chatform").addEventListener("submit",e=>{e.preventDefault();const el=document.getElementById("question"),q=el.value.trim();if(!q)return;addBubble(q,"user");addBubble(botReply(q),"bot");el.value="";});
+function caseAnswer(n,opt){const key={1:1,2:0,3:2,4:0}[n];const good=opt===key;const msg={1:"Tindakan terbaik adalah ikut bahagia dan memberi selamat. Itu membantu menghindari hasad serta menjaga persaudaraan.",2:"Jawaban tepat: riya, apabila amal dilakukan agar dilihat dan dipuji. Periksa niat dan jangan mudah menghakimi orang hanya dari satu unggahan.",3:"Dahulukan kebutuhan, tunda keinginan, dan menabung. Itulah latihan hidup sederhana dan menghindari pemborosan.",4:"Itu takabur karena merasa lebih tinggi, mengejek orang lain, dan menolak nasihat. Prestasi seharusnya membuat kita bersyukur dan rendah hati."};const el=document.getElementById("case"+n);el.hidden=false;el.textContent=(good?"Tepat! ":"Belum tepat. ")+msg[n];}
+const qs=[
+["Sikap menggunakan harta secara berlebihan demi kesenangan disebut…",["Hasad","Berfoya-foya","Takabur","Sum’ah"],1,"Berfoya-foya adalah penggunaan harta secara berlebihan tanpa mempertimbangkan kebutuhan."],
+["Beramal agar dilihat dan dipuji orang lain disebut…",["Riya","Sum’ah","Hasad","Takabur"],0,"Riya berkaitan dengan keinginan agar amal dilihat."],
+["Menceritakan amal agar mendapat pujian disebut…",["Takabur","Hasad","Sum’ah","Riya"],2,"Sum’ah berkaitan dengan memperdengarkan atau memberitahukan amal untuk pujian."],
+["Merasa diri paling hebat dan merendahkan orang lain merupakan…",["Hasad","Takabur","Riya","Hemat"],1,"Takabur ditandai kesombongan dan meremehkan orang lain."],
+["Berharap nikmat orang lain hilang merupakan ciri…",["Syukur","Ikhlas","Sum’ah","Hasad"],3,"Hasad adalah dengki terhadap nikmat yang dimiliki orang lain."],
+["Salah satu manfaat menghindari hidup berfoya-foya adalah…",["Mudah berutang","Hidup lebih hemat dan teratur","Selalu dipuji","Merasa lebih hebat"],1,"Hidup sederhana membantu mengatur kebutuhan, menabung, dan peduli kepada sesama."],
+["Cara melatih keikhlasan adalah…",["Beramal hanya saat dilihat","Selalu menceritakan amal","Meluruskan niat dan tidak bergantung pada pujian","Membandingkan amal"],2,"Keikhlasan dilatih dengan meluruskan niat dan berbuat baik bukan demi pujian."],
+["Ketika teman mendapat prestasi, sikap yang tepat adalah…",["Memberi selamat dan ikut bahagia","Berharap ia gagal","Mengejeknya","Menyebarkan kabar buruk"],0,"Ikut bahagia dan memberi selamat menjaga persaudaraan serta menghindari hasad."],
+["Sikap rendah hati ditunjukkan dengan…",["Menolak semua nasihat","Meremehkan teman","Membanggakan diri","Menerima nasihat dan menghargai orang lain"],3,"Rendah hati membuat kita mau belajar dan menghormati sesama."],
+["Jika ingin membeli barang hanya demi gengsi, sebaiknya…",["Memaksakan membeli","Berutang tanpa rencana","Menimbang kebutuhan dan mengutamakan prioritas","Mengejek yang tidak punya"],2,"Mendahulukan kebutuhan merupakan latihan hidup sederhana."]
+];
+const qform=document.getElementById("quiz");
+qform.innerHTML=qs.map((q,i)=>`<div class="quiz-item"><p>${i+1}. ${q[0]}</p>${q[1].map((a,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${"ABCD"[j]}. ${a}</label>`).join("")}<div class="muted small" id="ex${i}" hidden></div></div>`).join("");
+function gradeQuiz(){let score=0,done=0;qs.forEach((q,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`),ex=document.getElementById("ex"+i);ex.hidden=false;if(sel){done++;if(+sel.value===q[2])score++;}ex.textContent="Pembahasan: "+q[3];});const val=Math.round(score/qs.length*100),r=document.getElementById("quizresult");r.style.display="block";r.innerHTML=`<h3>Skor kamu: ${val}</h3><p>Jawaban benar ${score} dari ${qs.length}. ${done<qs.length?"Masih ada "+(qs.length-done)+" soal yang belum dijawab. ":""}${val>=75?"Bagus! Target nilai minimal 75 tercapai. Terus biasakan akhlak mulia.":"Ayo pelajari kembali materi yang belum dipahami, lalu ulangi kuis."}</p>`;r.scrollIntoView({block:"nearest"});}
+function resetQuiz(){qform.reset();qs.forEach((q,i)=>document.getElementById("ex"+i).hidden=true);document.getElementById("quizresult").style.display="none";}
+function saveReflection(){try{localStorage.setItem("pai_reflection",document.getElementById("reflection").value);localStorage.setItem("pai_commitment",document.getElementById("commitment").value);document.getElementById("savednote").textContent="Tersimpan pada browser/perangkat ini. Jazakallah khair!";}catch(e){document.getElementById("savednote").textContent="Penyimpanan browser tidak tersedia. Silakan salin tulisanmu.";}}
+try{document.getElementById("reflection").value=localStorage.getItem("pai_reflection")||"";document.getElementById("commitment").value=localStorage.getItem("pai_commitment")||"";}catch(e){}
+</script>
+</body></html>
